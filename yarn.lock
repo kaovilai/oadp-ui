@@ -3618,7 +3618,7 @@ __metadata:
     react-compiler-runtime: "npm:^1.0.0"
     react-dom: "npm:^18.3.1"
     react-i18next: "npm:~16.5.8"
-    react-router: "npm:~7.18.1"
+    react-router: "npm:~7.18.5"
     stylelint: "npm:^17.14.1"
     stylelint-config-standard: "npm:^40.0.0"
     ts-checker-rspack-plugin: "npm:^1.6.0"
@@ -7534,9 +7534,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:~7.18.1":
-  version: 7.18.2
-  resolution: "react-router@npm:7.18.2"
+"react-router@npm:~7.18.5":
+  version: 7.18.5
+  resolution: "react-router@npm:7.18.5"
   dependencies:
     cookie: "npm:^1.0.1"
     set-cookie-parser: "npm:^2.6.0"
@@ -7546,7 +7546,7 @@ __metadata:
   peerDependenciesMeta:
     react-dom:
       optional: true
-  checksum: 10c0/513b04adf020fcf95124557418e003d16b175765045332858d5817b045e49dfe33b529c4871c57b0cddf24fa5432589ffc45d1a9a5b398b069f02adb755fab15
+  checksum: 10c0/dbed9b4d0019873615028e2fe7bf7782ab4f41d9f287595b9a82f4a6d619dc5d3b88449fb3e717282f9f558312f29f88325372a7bb67355472703291607f9280
   languageName: node
   linkType: hard
 
